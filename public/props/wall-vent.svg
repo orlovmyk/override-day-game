@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64.00 61.40" width="64.00" height="61.40">
+  <!-- Wall vent louver grille projected onto the right wall toward the room VP (642.6, 367.3) -->
+  <polygon points="2.00,2.00 62.00,11.39 62.00,59.40 2.00,44.00" fill="#2B3036" stroke="#15181C" stroke-width="0.36" stroke-linejoin="round"/>
+  <line x1="2.42" y1="2.40" x2="61.45" y2="11.69" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="0.24"/>
+  <polygon points="6.24,7.33 56.58,15.77 56.58,52.79 6.24,40.42" fill="#1F2328" stroke="#0F1215" stroke-width="0.24"/>
+  <g stroke-linecap="butt" fill="none"><line x1="8.39" y1="11.10" x2="53.91" y2="19.10" stroke="#6F7882" stroke-width="1.44"/><line x1="8.39" y1="16.22" x2="53.91" y2="24.76" stroke="#6F7882" stroke-width="1.44"/><line x1="8.39" y1="21.34" x2="53.91" y2="30.42" stroke="#6F7882" stroke-width="1.44"/><line x1="8.39" y1="26.45" x2="53.91" y2="36.09" stroke="#6F7882" stroke-width="1.44"/><line x1="8.39" y1="31.57" x2="53.91" y2="41.75" stroke="#6F7882" stroke-width="1.44"/><line x1="8.39" y1="36.69" x2="53.91" y2="47.41" stroke="#6F7882" stroke-width="1.44"/></g>
+  <g stroke="#A9B1B9" fill="none"><line x1="8.39" y1="10.59" x2="53.91" y2="18.53" stroke="#A9B1B9" stroke-width="0.24"/><line x1="8.39" y1="15.71" x2="53.91" y2="24.19" stroke="#A9B1B9" stroke-width="0.24"/><line x1="8.39" y1="20.83" x2="53.91" y2="29.86" stroke="#A9B1B9" stroke-width="0.24"/><line x1="8.39" y1="25.94" x2="53.91" y2="35.52" stroke="#A9B1B9" stroke-width="0.24"/><line x1="8.39" y1="31.06" x2="53.91" y2="41.18" stroke="#A9B1B9" stroke-width="0.24"/><line x1="8.39" y1="36.18" x2="53.91" y2="46.85" stroke="#A9B1B9" stroke-width="0.24"/></g>
+  <g fill="#868E96" stroke="#15181C" stroke-width="1"><ellipse cx="4.11" cy="4.19" rx="0.60" ry="0.60"/><ellipse cx="59.27" cy="13.07" rx="0.60" ry="0.60"/><ellipse cx="4.11" cy="42.68" rx="0.60" ry="0.60"/><ellipse cx="59.27" cy="56.60" rx="0.60" ry="0.60"/></g>
+</svg>

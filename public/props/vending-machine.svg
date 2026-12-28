@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 333 512" width="333" height="512">
+  <defs>
+    <radialGradient id="vm-floor-shadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0F141A" stop-opacity="0.36"/>
+      <stop offset="72%" stop-color="#0F141A" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#0F141A" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="vm-body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#555B62"/>
+      <stop offset="55%" stop-color="#454B52"/>
+      <stop offset="100%" stop-color="#353A40"/>
+    </linearGradient>
+    <linearGradient id="vm-trim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C4C8CC"/>
+      <stop offset="100%" stop-color="#9AA0A6"/>
+    </linearGradient>
+    <linearGradient id="vm-window" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#26323A"/>
+      <stop offset="100%" stop-color="#192026"/>
+    </linearGradient>
+  </defs>
+  <style>
+    @keyframes vmBlink { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+    .vm-led { animation: vmBlink 2.8s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+
+  <!-- Floor contact shadow -->
+  <ellipse cx="166.5" cy="501" rx="146" ry="9" fill="url(#vm-floor-shadow)"/>
+
+  <!-- Rubber feet -->
+  <rect x="38" y="480" width="38" height="18" rx="3" fill="#1F2328" stroke="#15181C" stroke-width="1.5"/>
+  <rect x="257" y="480" width="38" height="18" rx="3" fill="#1F2328" stroke="#15181C" stroke-width="1.5"/>
+
+  <!-- Main Chassis -->
+  <rect x="22" y="16" width="289" height="468" rx="8" fill="url(#vm-body)" stroke="#1F2328" stroke-width="2.2"/>
+  <line x1="30" y1="18.5" x2="303" y2="18.5" stroke="#FFFFFF" stroke-width="1.3" stroke-opacity="0.22"/>
+
+  <!-- Top Header Band -->
+  <rect x="34" y="28" width="265" height="32" rx="4" fill="#2B3036" stroke="#15181C" stroke-width="1.4"/>
+  <rect x="42" y="34" width="184" height="20" rx="2" fill="#2E8EA8" fill-opacity="0.25" stroke="#2E8EA8" stroke-width="1"/>
+  <text x="134" y="48" text-anchor="middle" font-family="Inter, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="2" fill="#E4E6E8">PROVISIONS</text>
+  <circle cx="282" cy="44" r="4.5" fill="#34D399" class="vm-led"/>
+
+  <!-- Left Display Glass Window -->
+  <rect x="36" y="72" width="184" height="284" rx="5" fill="url(#vm-window)" stroke="#15181C" stroke-width="2"/>
+
+  <!-- 4 Interior Shelves with minimalist Lumon rations/cans -->
+  <!-- Shelf 1: Off-white & Cyan cans -->
+  <rect x="40" y="132" width="176" height="6" fill="#555B62"/>
+  <g stroke="#1F2328" stroke-width="1">
+    <rect x="48" y="96" width="22" height="36" rx="3" fill="#E4E6E8"/><rect x="48" y="106" width="22" height="7" fill="#2E8EA8"/>
+    <rect x="76" y="96" width="22" height="36" rx="3" fill="#E4E6E8"/><rect x="76" y="106" width="22" height="7" fill="#2E8EA8"/>
+    <rect x="108" y="96" width="22" height="36" rx="3" fill="#C4C8CC"/><rect x="108" y="106" width="22" height="7" fill="#2F7D5B"/>
+    <rect x="136" y="96" width="22" height="36" rx="3" fill="#C4C8CC"/><rect x="136" y="106" width="22" height="7" fill="#2F7D5B"/>
+    <rect x="168" y="96" width="22" height="36" rx="3" fill="#E4E6E8"/><rect x="168" y="106" width="22" height="7" fill="#D95B26"/>
+  </g>
+
+  <!-- Shelf 2: Ration boxes -->
+  <rect x="40" y="202" width="176" height="6" fill="#555B62"/>
+  <g stroke="#1F2328" stroke-width="1">
+    <rect x="48" y="160" width="32" height="42" rx="2" fill="#B2B7BC"/><rect x="54" y="168" width="20" height="8" fill="#D4A024"/>
+    <rect x="88" y="160" width="32" height="42" rx="2" fill="#E4E6E8"/><rect x="94" y="168" width="20" height="8" fill="#2E8EA8"/>
+    <rect x="128" y="160" width="32" height="42" rx="2" fill="#B2B7BC"/><rect x="134" y="168" width="20" height="8" fill="#A62626"/>
+    <rect x="168" y="160" width="32" height="42" rx="2" fill="#E4E6E8"/><rect x="174" y="168" width="20" height="8" fill="#495B4D"/>
+  </g>
+
+  <!-- Shelf 3: Pouches & tubes -->
+  <rect x="40" y="272" width="176" height="6" fill="#555B62"/>
+  <g stroke="#1F2328" stroke-width="1">
+    <rect x="50" y="232" width="26" height="40" rx="2" fill="#E4E6E8"/><line x1="54" y1="244" x2="72" y2="244" stroke="#2B3036" stroke-width="2"/>
+    <rect x="84" y="232" width="26" height="40" rx="2" fill="#C4C8CC"/><line x1="88" y1="244" x2="106" y2="244" stroke="#2E8EA8" stroke-width="2"/>
+    <rect x="118" y="232" width="26" height="40" rx="2" fill="#E4E6E8"/><line x1="122" y1="244" x2="140" y2="244" stroke="#D95B26" stroke-width="2"/>
+    <rect x="152" y="232" width="26" height="40" rx="2" fill="#C4C8CC"/><line x1="156" y1="244" x2="174" y2="244" stroke="#2F7D5B" stroke-width="2"/>
+    <rect x="184" y="232" width="20" height="40" rx="2" fill="#9AA0A6"/>
+  </g>
+
+  <!-- Shelf 4: Bottles -->
+  <rect x="40" y="342" width="176" height="6" fill="#555B62"/>
+  <g stroke="#1F2328" stroke-width="1">
+    <rect x="52" y="302" width="20" height="40" rx="4" fill="#9AA0A6"/><rect x="57" y="294" width="10" height="8" rx="1" fill="#2B3036"/>
+    <rect x="82" y="302" width="20" height="40" rx="4" fill="#9AA0A6"/><rect x="87" y="294" width="10" height="8" rx="1" fill="#2B3036"/>
+    <rect x="116" y="302" width="20" height="40" rx="4" fill="#5CC4DB" fill-opacity="0.65"/><rect x="121" y="294" width="10" height="8" rx="1" fill="#2B3036"/>
+    <rect x="146" y="302" width="20" height="40" rx="4" fill="#5CC4DB" fill-opacity="0.65"/><rect x="151" y="294" width="10" height="8" rx="1" fill="#2B3036"/>
+    <rect x="178" y="302" width="20" height="40" rx="4" fill="#E4E6E8"/><rect x="183" y="294" width="10" height="8" rx="1" fill="#D95B26"/>
+  </g>
+
+  <!-- Diagonal subtle glass sheen -->
+  <polygon points="38,74 110,74 56,354 38,354" fill="#FFFFFF" fill-opacity="0.06"/>
+
+  <!-- Right Control Column -->
+  <rect x="232" y="72" width="67" height="284" rx="4" fill="url(#vm-trim)" stroke="#2B3036" stroke-width="1.6"/>
+  <!-- Digital LCD readout -->
+  <rect x="240" y="84" width="51" height="24" rx="3" fill="#15181C" stroke="#2B3036" stroke-width="1.2"/>
+  <text x="265.5" y="100" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="11" font-weight="700" fill="#5CC4DB" class="vm-led">A-04</text>
+  <!-- Keypad grid -->
+  <g fill="#454B52" stroke="#1F2328" stroke-width="1">
+    <rect x="242" y="120" width="13" height="13" rx="2"/><rect x="259" y="120" width="13" height="13" rx="2"/><rect x="276" y="120" width="13" height="13" rx="2"/>
+    <rect x="242" y="138" width="13" height="13" rx="2"/><rect x="259" y="138" width="13" height="13" rx="2"/><rect x="276" y="138" width="13" height="13" rx="2"/>
+    <rect x="242" y="156" width="13" height="13" rx="2"/><rect x="259" y="156" width="13" height="13" rx="2"/><rect x="276" y="156" width="13" height="13" rx="2"/>
+    <rect x="242" y="174" width="13" height="13" rx="2" fill="#D95B26"/><rect x="259" y="174" width="13" height="13" rx="2"/><rect x="276" y="174" width="13" height="13" rx="2" fill="#2F7D5B"/>
+  </g>
+  <!-- Token / Card slot -->
+  <rect x="242" y="206" width="47" height="38" rx="3" fill="#3B4046" stroke="#1F2328" stroke-width="1.2"/>
+  <rect x="250" y="216" width="31" height="4" rx="1.5" fill="#15181C"/>
+  <circle cx="265.5" cy="232" r="4" fill="#2E8EA8"/>
+  <!-- Coin return -->
+  <rect x="248" y="264" width="35" height="28" rx="3" fill="#2B3036" stroke="#15181C" stroke-width="1.2"/>
+  <rect x="254" y="272" width="23" height="12" rx="1.5" fill="#15181C"/>
+
+  <!-- Lower Pickup Chute -->
+  <rect x="36" y="372" width="263" height="86" rx="5" fill="#2B3036" stroke="#15181C" stroke-width="1.8"/>
+  <rect x="50" y="386" width="235" height="58" rx="4" fill="#15181C" stroke="#3B4046" stroke-width="1.2"/>
+  <!-- Push flap highlight -->
+  <rect x="56" y="392" width="223" height="18" rx="2" fill="#2B3036"/>
+  <text x="167.5" y="404" text-anchor="middle" font-family="Inter, Helvetica Neue, Arial, sans-serif" font-size="8.5" font-weight="700" letter-spacing="1.6" fill="#9AA0A6">PUSH</text>
+</svg>

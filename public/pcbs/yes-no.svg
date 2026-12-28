@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 520" preserveAspectRatio="xMidYMid slice">
+<rect width="400" height="520" fill="#3a3a26"/>
+<g fill="none" stroke="#c9a36a" stroke-width="3" stroke-linejoin="round">
+<path d="M200 30V120"/><path d="M200 400V490"/><path d="M200 120H90V200"/><path d="M200 120H310V200"/>
+<path d="M90 320V400H200"/><path d="M310 320V400H200"/><path d="M40 260H20"/><path d="M360 260H380"/>
+</g>
+<g fill="#111815"><rect x="50" y="200" width="80" height="120"/><rect x="270" y="200" width="80" height="120"/></g>
+<g fill="#b08d57"><rect x="40" y="215" width="10" height="6"/><rect x="40" y="240" width="10" height="6"/><rect x="40" y="265" width="10" height="6"/><rect x="40" y="290" width="10" height="6"/><rect x="350" y="215" width="10" height="6"/><rect x="350" y="240" width="10" height="6"/><rect x="350" y="265" width="10" height="6"/><rect x="350" y="290" width="10" height="6"/></g>
+<circle cx="200" cy="260" r="26" fill="none" stroke="#e9e6da" stroke-width="3"/><circle cx="200" cy="260" r="8" fill="#c9a36a"/>
+<g fill="#5a6a3a"><rect x="150" y="70" width="14" height="30"/><rect x="236" y="70" width="14" height="30"/></g>
+<g fill="#0d1210" stroke="#c9a36a" stroke-width="2"><circle cx="200" cy="18" r="7"/><circle cx="200" cy="502" r="7"/></g>
+<text x="30" y="500" font-family="monospace" font-size="14" fill="#e9e6da">EF-YN-06</text>
+</svg>

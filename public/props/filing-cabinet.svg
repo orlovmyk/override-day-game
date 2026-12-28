@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 268 512" width="268" height="512">
+  <defs>
+    <radialGradient id="fc-floor-shadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0F141A" stop-opacity="0.34"/>
+      <stop offset="72%" stop-color="#0F141A" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#0F141A" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="fc-body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#60676F"/>
+      <stop offset="100%" stop-color="#454B52"/>
+    </linearGradient>
+    <linearGradient id="fc-drawer" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#B6BBC0"/>
+      <stop offset="65%" stop-color="#A5ABB1"/>
+      <stop offset="100%" stop-color="#969CA3"/>
+    </linearGradient>
+    <linearGradient id="fc-pull" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C4C8CC"/>
+      <stop offset="100%" stop-color="#8F969E"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Floor contact shadow -->
+  <ellipse cx="134" cy="501" rx="114" ry="9" fill="url(#fc-floor-shadow)"/>
+
+  <!-- Recessed Toe-Kick Base Plinth -->
+  <rect x="34" y="476" width="200" height="22" rx="2" fill="#2B3036" stroke="#1F2328" stroke-width="1.4"/>
+  <rect x="35" y="477" width="198" height="5" fill="#15181C" fill-opacity="0.5"/>
+
+  <!-- Outer Architectural Steel Body -->
+  <rect x="24" y="12" width="220" height="468" rx="4" fill="url(#fc-body)" stroke="#23282E" stroke-width="1.8"/>
+  <!-- Top studio bevel highlight -->
+  <line x1="28" y1="14" x2="240" y2="14" stroke="#FFFFFF" stroke-width="1.2" stroke-opacity="0.28"/>
+
+  <!-- Top Lock Bar & Asset Code -->
+  <rect x="32" y="18" width="204" height="18" rx="1.5" fill="#767D85" stroke="#2B3036" stroke-width="1"/>
+  <line x1="33" y1="19.2" x2="235" y2="19.2" stroke="#FFFFFF" stroke-width="0.9" stroke-opacity="0.24"/>
+  <!-- Tiny asset tag left -->
+  <rect x="40" y="22.5" width="34" height="9" rx="1" fill="#3B4046"/>
+  <rect x="44" y="25.5" width="18" height="3" rx="0.6" fill="#C4C8CC"/>
+  <rect x="65" y="25.5" width="5" height="3" rx="0.6" fill="#2E8EA8"/>
+  <!-- Top cylinder lock right -->
+  <circle cx="220" cy="27" r="6" fill="#B2B7BC" stroke="#2B3036" stroke-width="1.2"/>
+  <circle cx="220" cy="27" r="3.6" fill="#8C939B"/>
+  <rect x="219.1" y="24.2" width="1.8" height="5.6" rx="0.5" fill="#1F2328"/>
+
+  <!-- Recessed Drawer Cavity -->
+  <rect x="32" y="40" width="204" height="432" rx="1.5" fill="#23282E"/>
+
+  <!-- Drawer 1 -->
+  <g id="drawer-1" transform="translate(36, 44)">
+    <rect width="196" height="101" rx="1.5" fill="url(#fc-drawer)" stroke="#2B3036" stroke-width="1.2"/>
+    <line x1="1.5" y1="1.5" x2="194.5" y2="1.5" stroke="#FFFFFF" stroke-width="1.1" stroke-opacity="0.34"/>
+    <line x1="1.5" y1="99.5" x2="194.5" y2="99.5" stroke="#555B62" stroke-width="1" stroke-opacity="0.55"/>
+    <!-- Label holder -->
+    <rect x="60" y="15" width="76" height="26" rx="1.5" fill="#454B52" stroke="#2B3036" stroke-width="1"/>
+    <rect x="65" y="19" width="66" height="18" rx="0.8" fill="#E4E6E8"/>
+    <rect x="71" y="24" width="38" height="2.6" rx="0.6" fill="#454B52"/>
+    <rect x="71" y="29.5" width="24" height="2" rx="0.6" fill="#9AA0A6"/>
+    <!-- Recessed Braun handle pull -->
+    <rect x="50" y="54" width="96" height="20" rx="2.5" fill="#1F2328" stroke="#3B4046" stroke-width="1"/>
+    <rect x="52" y="55" width="92" height="7" rx="1.2" fill="url(#fc-pull)"/>
+    <line x1="53" y1="56" x2="143" y2="56" stroke="#FFFFFF" stroke-width="0.9" stroke-opacity="0.4"/>
+  </g>
+
+  <!-- Drawer 2 (with Signal Orange index marker) -->
+  <g id="drawer-2" transform="translate(36, 151)">
+    <rect width="196" height="101" rx="1.5" fill="url(#fc-drawer)" stroke="#2B3036" stroke-width="1.2"/>
+    <line x1="1.5" y1="1.5" x2="194.5" y2="1.5" stroke="#FFFFFF" stroke-width="1.1" stroke-opacity="0.34"/>
+    <line x1="1.5" y1="99.5" x2="194.5" y2="99.5" stroke="#555B62" stroke-width="1" stroke-opacity="0.55"/>
+    <!-- Label holder -->
+    <rect x="60" y="15" width="76" height="26" rx="1.5" fill="#454B52" stroke="#2B3036" stroke-width="1"/>
+    <rect x="65" y="19" width="66" height="18" rx="0.8" fill="#E4E6E8"/>
+    <!-- Signal Orange index marker tab -->
+    <rect x="65" y="19" width="7" height="18" rx="0.6" fill="#D95B26"/>
+    <rect x="76" y="24" width="42" height="2.6" rx="0.6" fill="#454B52"/>
+    <rect x="76" y="29.5" width="28" height="2" rx="0.6" fill="#9AA0A6"/>
+    <!-- Recessed Braun handle pull -->
+    <rect x="50" y="54" width="96" height="20" rx="2.5" fill="#1F2328" stroke="#3B4046" stroke-width="1"/>
+    <rect x="52" y="55" width="92" height="7" rx="1.2" fill="url(#fc-pull)"/>
+    <line x1="53" y1="56" x2="143" y2="56" stroke="#FFFFFF" stroke-width="0.9" stroke-opacity="0.4"/>
+  </g>
+
+  <!-- Drawer 3 -->
+  <g id="drawer-3" transform="translate(36, 258)">
+    <rect width="196" height="101" rx="1.5" fill="url(#fc-drawer)" stroke="#2B3036" stroke-width="1.2"/>
+    <line x1="1.5" y1="1.5" x2="194.5" y2="1.5" stroke="#FFFFFF" stroke-width="1.1" stroke-opacity="0.34"/>
+    <line x1="1.5" y1="99.5" x2="194.5" y2="99.5" stroke="#555B62" stroke-width="1" stroke-opacity="0.55"/>
+    <!-- Label holder -->
+    <rect x="60" y="15" width="76" height="26" rx="1.5" fill="#454B52" stroke="#2B3036" stroke-width="1"/>
+    <rect x="65" y="19" width="66" height="18" rx="0.8" fill="#E4E6E8"/>
+    <rect x="71" y="24" width="32" height="2.6" rx="0.6" fill="#454B52"/>
+    <rect x="71" y="29.5" width="46" height="2" rx="0.6" fill="#9AA0A6"/>
+    <!-- Recessed Braun handle pull -->
+    <rect x="50" y="54" width="96" height="20" rx="2.5" fill="#1F2328" stroke="#3B4046" stroke-width="1"/>
+    <rect x="52" y="55" width="92" height="7" rx="1.2" fill="url(#fc-pull)"/>
+    <line x1="53" y1="56" x2="143" y2="56" stroke="#FFFFFF" stroke-width="0.9" stroke-opacity="0.4"/>
+  </g>
+
+  <!-- Drawer 4 -->
+  <g id="drawer-4" transform="translate(36, 365)">
+    <rect width="196" height="101" rx="1.5" fill="url(#fc-drawer)" stroke="#2B3036" stroke-width="1.2"/>
+    <line x1="1.5" y1="1.5" x2="194.5" y2="1.5" stroke="#FFFFFF" stroke-width="1.1" stroke-opacity="0.34"/>
+    <line x1="1.5" y1="99.5" x2="194.5" y2="99.5" stroke="#555B62" stroke-width="1" stroke-opacity="0.55"/>
+    <!-- Label holder -->
+    <rect x="60" y="15" width="76" height="26" rx="1.5" fill="#454B52" stroke="#2B3036" stroke-width="1"/>
+    <rect x="65" y="19" width="66" height="18" rx="0.8" fill="#E4E6E8"/>
+    <rect x="71" y="24" width="44" height="2.6" rx="0.6" fill="#454B52"/>
+    <rect x="71" y="29.5" width="20" height="2" rx="0.6" fill="#9AA0A6"/>
+    <!-- Recessed Braun handle pull -->
+    <rect x="50" y="54" width="96" height="20" rx="2.5" fill="#1F2328" stroke="#3B4046" stroke-width="1"/>
+    <rect x="52" y="55" width="92" height="7" rx="1.2" fill="url(#fc-pull)"/>
+    <line x1="53" y1="56" x2="143" y2="56" stroke="#FFFFFF" stroke-width="0.9" stroke-opacity="0.4"/>
+  </g>
+</svg>

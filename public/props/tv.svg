@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 289" width="512" height="289">
+  <defs>
+    <linearGradient id="tv-wall-shadow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0F141A" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#0F141A" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="tv-bezel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#454B52"/>
+      <stop offset="50%" stop-color="#353A40"/>
+      <stop offset="100%" stop-color="#262A30"/>
+    </linearGradient>
+  </defs>
+  <style>
+    @keyframes tvLed { 0%, 100% { opacity: 1; } 50% { opacity: 0.45; } }
+    .tv-led { animation: tvLed 3.2s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+
+  <!-- Subtle wall drop shadow -->
+  <rect x="10" y="278" width="492" height="10" rx="3" fill="url(#tv-wall-shadow)"/>
+
+  <!-- Outer Matte Graphite Monitor Chassis -->
+  <rect x="4" y="4" width="504" height="277" rx="7" fill="url(#tv-bezel)" stroke="#15181C" stroke-width="2.2"/>
+  <!-- Top architectural bevel highlight -->
+  <line x1="12" y1="6.5" x2="500" y2="6.5" stroke="#FFFFFF" stroke-width="1.2" stroke-opacity="0.22"/>
+  <!-- Inner metallic trim ring -->
+  <rect x="11" y="10" width="490" height="262" rx="4" fill="none" stroke="#555B62" stroke-width="1"/>
+
+  <!-- Screen Recess (exact match for TvDecor.tsx TV_SCREEN: x=17, y=15.75, w=477, h=252) -->
+  <rect x="16" y="15" width="479" height="253.5" rx="2" fill="#15181C" stroke="#1F2328" stroke-width="1.4"/>
+
+  <!-- Lower chin details: minimal brand mark + status LED -->
+  <rect x="236" y="273.5" width="40" height="3" rx="1.5" fill="#6A727A"/>
+  <circle cx="486" cy="275" r="3" fill="#34D399" class="tv-led"/>
+  <rect x="462" y="273.5" width="14" height="3" rx="1" fill="#555B62"/>
+</svg>

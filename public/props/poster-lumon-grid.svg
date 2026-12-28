@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 480" width="420" height="480">
+  <defs>
+    <linearGradient id="plg-wall-shadow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0F141A" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#0F141A" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Subtle wall shadow -->
+  <rect x="16" y="464" width="388" height="12" rx="3" fill="url(#plg-wall-shadow)"/>
+
+  <!-- Slim Matte Graphite Frame -->
+  <rect x="12" y="12" width="396" height="452" rx="5" fill="#2B3036" stroke="#15181C" stroke-width="2.2"/>
+  <line x1="16" y1="14.5" x2="404" y2="14.5" stroke="#FFFFFF" stroke-width="1.1" stroke-opacity="0.22"/>
+
+  <!-- Off-White Swiss Paper -->
+  <rect x="24" y="24" width="372" height="428" fill="#E4E6E8" stroke="#1F2328" stroke-width="1"/>
+
+  <!-- 4x4 Modular Bauhaus / Lumon Matrix -->
+  <g stroke="#E4E6E8" stroke-width="4">
+    <!-- Row 1 -->
+    <rect x="46" y="46" width="82" height="72" fill="#2B3036"/>
+    <rect x="128" y="46" width="82" height="72" fill="#9AA0A6"/>
+    <rect x="210" y="46" width="82" height="72" fill="#2E8EA8"/>
+    <rect x="292" y="46" width="82" height="72" fill="#C4C8CC"/>
+    <!-- Row 2 -->
+    <rect x="46" y="118" width="82" height="72" fill="#C4C8CC"/>
+    <rect x="128" y="118" width="82" height="72" fill="#2E8EA8"/>
+    <rect x="210" y="118" width="82" height="72" fill="#2B3036"/>
+    <rect x="292" y="118" width="82" height="72" fill="#555B62"/>
+    <!-- Row 3 -->
+    <rect x="46" y="190" width="82" height="72" fill="#555B62"/>
+    <rect x="128" y="190" width="82" height="72" fill="#D95B26"/>
+    <rect x="210" y="190" width="82" height="72" fill="#C4C8CC"/>
+    <rect x="292" y="190" width="82" height="72" fill="#2B3036"/>
+    <!-- Row 4 -->
+    <rect x="46" y="262" width="82" height="72" fill="#2E8EA8"/>
+    <rect x="128" y="262" width="82" height="72" fill="#2B3036"/>
+    <rect x="210" y="262" width="82" height="72" fill="#9AA0A6"/>
+    <rect x="292" y="262" width="82" height="72" fill="#2E8EA8"/>
+  </g>
+  <!-- Focal geometric circle inside orange cell -->
+  <circle cx="169" cy="226" r="18" fill="#E4E6E8"/>
+
+  <!-- Swiss Footer Typography -->
+  <line x1="46" y1="358" x2="374" y2="358" stroke="#1F2328" stroke-width="2.5"/>
+  <text x="46" y="392" font-family="Inter, Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="800" letter-spacing="2" fill="#1F2328">EXIT FORM</text>
+  <text x="374" y="390" text-anchor="end" font-family="Inter, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="1.6" fill="#2E8EA8">DIV. 07</text>
+  <text x="46" y="424" font-family="Inter, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="700" letter-spacing="2.2" fill="#555B62">ORDER THROUGH PRECISION</text>
+</svg>

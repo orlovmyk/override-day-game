@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 154 512" width="154" height="512">
+  <defs>
+    <radialGradient id="fi-floor-shadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0F141A" stop-opacity="0.35"/>
+      <stop offset="72%" stop-color="#0F141A" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#0F141A" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="fi-pot" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#C4C8CC"/>
+      <stop offset="35%" stop-color="#B2B7BC"/>
+      <stop offset="80%" stop-color="#8F969E"/>
+      <stop offset="100%" stop-color="#767D85"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Floor contact shadow -->
+  <ellipse cx="77" cy="501" rx="58" ry="8.5" fill="url(#fi-floor-shadow)"/>
+
+  <!-- Architectural Cylinder Planter -->
+  <path d="M 32 374 L 122 374 L 114 494 C 114 498 40 498 40 494 Z" fill="url(#fi-pot)" stroke="#2B3036" stroke-width="2"/>
+  <rect x="28" y="366" width="98" height="14" rx="3" fill="#C4C8CC" stroke="#2B3036" stroke-width="1.8"/>
+  <line x1="32" y1="368.5" x2="122" y2="368.5" stroke="#FFFFFF" stroke-width="1.2" stroke-opacity="0.35"/>
+  <!-- Soil rim -->
+  <ellipse cx="77" cy="366" rx="44" ry="5" fill="#2B3036"/>
+
+  <!-- Clean Geometric Architectural Trunk & Branches -->
+  <g stroke="#3B4046" stroke-linecap="round" fill="none">
+    <path d="M 77 366 L 77 90" stroke-width="8"/>
+    <path d="M 75 366 L 75 90" stroke="#555B62" stroke-width="2.5"/>
+    <path d="M 77 300 L 44 260" stroke-width="5"/>
+    <path d="M 77 270 L 112 232" stroke-width="5"/>
+    <path d="M 77 224 L 40 186" stroke-width="4.5"/>
+    <path d="M 77 190 L 114 152" stroke-width="4.5"/>
+    <path d="M 77 146 L 46 112" stroke-width="4"/>
+    <path d="M 77 122 L 106 86" stroke-width="4"/>
+  </g>
+
+  <!-- Layered Geometric Sage-Green Leaves (back layer) -->
+  <g stroke="#2B3036" stroke-width="1.5">
+    <path d="M 77 304 C 46 312 18 292 20 264 C 46 258 68 278 77 304 Z" fill="#495B4D"/>
+    <path d="M 77 276 C 108 284 138 264 136 234 C 110 228 86 248 77 276 Z" fill="#495B4D"/>
+    <path d="M 77 232 C 42 238 14 214 18 184 C 46 180 68 202 77 232 Z" fill="#495B4D"/>
+    <path d="M 77 198 C 112 204 140 180 136 150 C 108 146 86 168 77 198 Z" fill="#495B4D"/>
+    <path d="M 77 154 C 46 156 22 132 28 104 C 54 102 70 124 77 154 Z" fill="#495B4D"/>
+    <path d="M 77 126 C 106 128 130 104 124 76 C 98 74 84 96 77 126 Z" fill="#495B4D"/>
+  </g>
+
+  <!-- Mid-layer crisp sage leaves -->
+  <g stroke="#2B3036" stroke-width="1.5">
+    <path d="M 77 288 C 56 274 36 242 46 218 C 70 228 80 258 77 288 Z" fill="#5D7060"/>
+    <path d="M 77 254 C 98 240 120 210 110 184 C 86 194 74 224 77 254 Z" fill="#5D7060"/>
+    <path d="M 77 206 C 54 192 34 162 44 138 C 68 148 80 176 77 206 Z" fill="#5D7060"/>
+    <path d="M 77 172 C 98 158 118 128 108 104 C 84 114 74 142 77 172 Z" fill="#5D7060"/>
+    <path d="M 77 116 C 58 96 52 60 77 30 C 102 60 96 96 77 116 Z" fill="#5D7060"/>
+  </g>
+
+  <!-- Front highlight leaves -->
+  <g stroke="#2B3036" stroke-width="1.4">
+    <path d="M 77 248 C 60 242 48 220 56 202 C 72 208 80 228 77 248 Z" fill="#708474"/>
+    <path d="M 77 188 C 94 182 106 160 98 142 C 82 148 74 168 77 188 Z" fill="#708474"/>
+    <path d="M 77 138 C 62 128 54 106 64 90 C 78 98 82 118 77 138 Z" fill="#708474"/>
+    <path d="M 77 92 C 66 76 66 50 77 34 C 88 50 88 76 77 92 Z" fill="#708474"/>
+  </g>
+</svg>

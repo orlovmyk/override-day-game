@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 520" preserveAspectRatio="xMidYMid slice">
+<rect width="400" height="520" fill="#243b34"/>
+<g fill="none" stroke="#c9a36a" stroke-width="2.5" stroke-linejoin="round">
+<path d="M20 60H380"/><path d="M20 72H380"/><path d="M20 84H380"/><path d="M20 96H380"/>
+<path d="M60 130V300H20"/><path d="M130 130V260H340"/><path d="M200 130V330H380"/><path d="M270 130V400"/>
+<path d="M60 450H200V380"/><path d="M340 300V450H300"/>
+</g>
+<g fill="#111815"><rect x="40" y="140" width="60" height="30"/><rect x="120" y="140" width="60" height="30"/><rect x="200" y="140" width="60" height="30"/><rect x="280" y="140" width="60" height="30"/><rect x="150" y="380" width="120" height="50"/></g>
+<g fill="#b08d57"><rect x="70" y="190" width="20" height="8"/><rect x="110" y="190" width="20" height="8"/><rect x="150" y="190" width="20" height="8"/><rect x="190" y="190" width="20" height="8"/><circle cx="60" cy="300" r="7"/><circle cx="340" cy="260" r="7"/></g>
+<g fill="#0d1210" stroke="#c9a36a" stroke-width="2"><circle cx="18" cy="18" r="7"/><circle cx="200" cy="18" r="7"/><circle cx="382" cy="18" r="7"/></g>
+<circle cx="320" cy="360" r="14" fill="#6b3a3a"/><circle cx="320" cy="360" r="6" fill="#c9a36a"/>
+<text x="30" y="500" font-family="monospace" font-size="14" fill="#e9e6da">EF-MT-02</text>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 520" preserveAspectRatio="xMidYMid slice">
+<rect width="400" height="520" fill="#2a3b30"/>
+<g fill="none" stroke="#b08d57" stroke-width="3" stroke-linejoin="round">
+<path d="M18 200H120L160 160H300"/><path d="M18 240H120L160 280H300"/><path d="M300 160V120H380"/><path d="M300 280V340H380"/>
+<path d="M200 60V160"/><path d="M200 280V470"/><path d="M60 330V470H140"/><path d="M340 200V240"/>
+</g>
+<g fill="#111815"><rect x="170" y="180" width="110" height="80"/><rect x="40" y="380" width="70" height="36"/></g>
+<g fill="#c9a36a"><rect x="160" y="190" width="10" height="5"/><rect x="160" y="210" width="10" height="5"/><rect x="160" y="230" width="10" height="5"/><rect x="160" y="245" width="10" height="5"/><circle cx="380" cy="120" r="7"/><circle cx="380" cy="340" r="7"/><circle cx="200" cy="60" r="7"/></g>
+<g fill="#7a6a3a"><rect x="330" y="195" width="20" height="10"/><rect x="330" y="215" width="20" height="10"/><rect x="330" y="235" width="20" height="10"/></g>
+<g fill="#0d1210" stroke="#c9a36a" stroke-width="2"><circle cx="15" cy="205" r="7"/><circle cx="15" cy="245" r="7"/><circle cx="385" cy="18" r="7"/></g>
+<path d="M240 400q20-30 40 0t40 0" fill="none" stroke="#d0603a" stroke-width="3"/>
+<text x="30" y="500" font-family="monospace" font-size="14" fill="#e9e6da">EF-OS-03</text>
+</svg>

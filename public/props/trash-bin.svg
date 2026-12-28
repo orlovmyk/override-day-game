@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 512" width="260" height="512">
+  <g id="tb-back">
+    <polygon points="36,110 224,110 224,126 36,126" fill="#4a525d" stroke="#14171b" stroke-width="2" stroke-linejoin="round"/>
+    <polygon points="44,114 216,114 216,126 44,126" fill="#0b0d10"/>
+  </g>
+  <g id="tb-paper">
+    <polygon points="70,126 84,102 102,126" fill="#e4e7eb" stroke="#14171b" stroke-width="1.5" stroke-linejoin="round"/>
+    <polygon points="154,126 172,108 190,126" fill="#cfd4da" stroke="#14171b" stroke-width="1.5" stroke-linejoin="round"/>
+  </g>
+  <g id="tb-body">
+    <polygon points="46,128 214,128 194,486 66,486" fill="#2a2f36"/>
+    <polygon points="46,128 70,128 80,486 66,486" fill="#fff" opacity="0.07"/>
+    <polygon points="190,128 214,128 194,486 184,486" fill="#000" opacity="0.25"/>
+    <g stroke="#3d444e" stroke-width="2">
+      <path d="M88 150 L92 476"/>
+      <path d="M130 150 L130 476"/>
+      <path d="M172 150 L168 476"/>
+    </g>
+    <polygon points="46,128 214,128 194,486 66,486" fill="none" stroke="#14171b" stroke-width="2" stroke-linejoin="round"/>
+    <polygon points="34,122 226,122 222,140 38,140" fill="#3b424c" stroke="#14171b" stroke-width="2" stroke-linejoin="round"/>
+    <rect x="36" y="123" width="188" height="3" fill="#9aa4b2" opacity="0.7"/>
+    <polygon points="64,486 196,486 194,494 66,494" fill="#15181c"/>
+  </g>
+</svg>

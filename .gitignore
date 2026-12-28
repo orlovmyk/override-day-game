@@ -1,0 +1,13 @@
+# Local agent briefs & scratch
+.tmp/
+
+# Dependencies & build
+node_modules/
+dist/
+.vite/
+
+# OS & editors
+.DS_Store
+*.log
+.env
+.env.local

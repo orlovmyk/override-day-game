@@ -1,0 +1,33 @@
+<svg viewBox="0 0 220 200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="tt-body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#B8BDC2"/>
+      <stop offset="0.5" stop-color="#A6ACB2"/>
+      <stop offset="1" stop-color="#90969E"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="204" height="184" rx="8" fill="url(#tt-body)" stroke="#15181C" stroke-width="2.2"/>
+  <line x1="16" y1="11" x2="204" y2="11" stroke="#FFFFFF" stroke-width="1.8" stroke-opacity="0.85"/>
+  <line x1="14" y1="189" x2="206" y2="189" stroke="#2B3036" stroke-width="2" stroke-opacity="0.7"/>
+  <rect x="24" y="26" width="172" height="90" rx="4" fill="#0f2a1a" stroke="#2B3036" stroke-width="2"/>
+  <line x1="34" y1="48" x2="150" y2="48" stroke="#7dffb0" stroke-width="3" stroke-opacity="0.6"/>
+  <line x1="34" y1="64" x2="120" y2="64" stroke="#7dffb0" stroke-width="3" stroke-opacity="0.45"/>
+  <line x1="34" y1="80" x2="136" y2="80" stroke="#7dffb0" stroke-width="3" stroke-opacity="0.3"/>
+  <text x="34" y="104" font-family="monospace" font-size="12" fill="#7dffb0" fill-opacity="0.85">&gt;</text>
+  <rect x="48" y="94" width="8" height="12" fill="#7dffb0" fill-opacity="0.9"/>
+  <rect x="57" y="128" width="22" height="18" rx="2.5" fill="#2B3036" stroke="#15181C" stroke-width="1"/>
+  <rect x="85" y="128" width="22" height="18" rx="2.5" fill="#2B3036" stroke="#15181C" stroke-width="1"/>
+  <rect x="113" y="128" width="22" height="18" rx="2.5" fill="#2B3036" stroke="#15181C" stroke-width="1"/>
+  <rect x="141" y="128" width="22" height="18" rx="2.5" fill="#2B3036" stroke="#15181C" stroke-width="1"/>
+  <rect x="57" y="152" width="22" height="18" rx="2.5" fill="#2B3036" stroke="#15181C" stroke-width="1"/>
+  <rect x="85" y="152" width="22" height="18" rx="2.5" fill="#2B3036" stroke="#15181C" stroke-width="1"/>
+  <rect x="113" y="152" width="22" height="18" rx="2.5" fill="#2B3036" stroke="#15181C" stroke-width="1"/>
+  <rect x="141" y="152" width="22" height="18" rx="2.5" fill="#2B3036" stroke="#15181C" stroke-width="1"/>
+  <circle cx="184" cy="38" r="3" fill="#e3a812" stroke="#15181C" stroke-width="0.8"/>
+  <g fill="#6A7078" stroke="#2B3036" stroke-width="1">
+    <circle cx="15" cy="15" r="3"/>
+    <circle cx="205" cy="15" r="3"/>
+    <circle cx="15" cy="185" r="3"/>
+    <circle cx="205" cy="185" r="3"/>
+  </g>
+</svg>
